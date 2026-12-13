@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Procedural Portal Effect
+  m_Shader: {fileID: 4800000, guid: fa57c1e73cab6ec48bb9c58105543f7b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _ENABLEINNEREMISSION_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AutoExpandMesh: 0
+    - _BandCount: 11.4
+    - _BandSpeed: 2.7
+    - _CenterFade: 1.48
+    - _Distortion: 0.146
+    - _EdgeFlicker: 0.7
+    - _EdgeNoiseScale: 0.5
+    - _EdgeNoiseSpeed: 0
+    - _EdgeSoftness: 0.05
+    - _EdgeWobble: 0.035
+    - _EnableInnerEmission: 1
+    - _ExpandPadding: 0.05
+    - _HaloIntensity: 0
+    - _InnerEmissionIntensity: 10.9
+    - _InnerEmissionLineStrength: 0.91
+    - _InnerFrameIntensity: 2
+    - _InnerFrameOffset: 0
+    - _InnerFrameWidth: 0.02
+    - _InnerIntensity: 1.7
+    - _MeshExpand: 1.2
+    - _NoiseScale: 1.6
+    - _NoiseSpeed: 1.16
+    - _Opacity: 1
+    - _OuterFrameWidth: 0.01
+    - _OuterHaloWidth: 0.2
+    - _OuterIntensity: 0
+    - _Rotation: 0
+    - _SparkDensity: 1
+    - _SparkIntensity: 2
+    - _SparkRingBias: 0.7
+    - _SparkSize: 0.04
+    - _SparkSpeed: 2
+    - _SwirlSpeed: 1.5
+    - _SwirlStrength: 5.91
+    m_Colors:
+    - _HoleColor: {r: 0.07924521, g: 0.07924521, b: 0.07924521, a: 1}
+    - _InnerColorA: {r: 0.35173362, g: 0.36422902, b: 0.3735848, a: 1}
+    - _InnerColorB: {r: 0.07843137, g: 0.71934205, b: 1, a: 1}
+    - _InnerEmissionColor: {r: 0.03545724, g: 0.753539, b: 1.25283, a: 1}
+    - _InnerFrameColor: {r: 0.06274509, g: 0.18217233, b: 0.43529412, a: 1}
+    - _OuterColor: {r: 0.27058825, g: 0.8000001, b: 1, a: 1}
+    - _OuterGlowColor: {r: 0.16037738, g: 0.16037738, b: 0.16037738, a: 1}
+    - _Size: {r: 0.5, g: 0.85, b: 0, a: 0}
+    - _SparkColor: {r: 0.9, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
